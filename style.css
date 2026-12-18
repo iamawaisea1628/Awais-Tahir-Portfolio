@@ -736,7 +736,7 @@ body {
 .ci-label { font-size: 11px; color: var(--text-3); font-family: var(--font-ui); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
 .ci-value { font-size: 15px; color: var(--text-1); text-decoration: none; transition: color .2s; }
 .ci-value:hover { color: var(--blue-light); }
-.social-row { display: flex; gap: 14px; }
+.social-row { display: flex; gap: 14px; flex-wrap: wrap; }
 .social-btn {
   display: inline-flex;
   align-items: center;
@@ -754,6 +754,9 @@ body {
 .linkedin:hover { background: rgba(201,168,76,.15); transform: translateY(-2px); box-shadow: 0 4px 16px rgba(201,168,76,.2); }
 .whatsapp { background: rgba(201,168,76,.06); border: 1px solid rgba(201,168,76,.2); color: var(--blue-light); }
 .whatsapp:hover { background: rgba(201,168,76,.13); transform: translateY(-2px); box-shadow: 0 4px 16px rgba(201,168,76,.18); }
+
+.facebook, .instagram, .youtube { background: rgba(201,168,76,.06); border: 1px solid rgba(201,168,76,.2); color: var(--blue-light); }
+.facebook:hover, .instagram:hover, .youtube:hover { background: rgba(201,168,76,.13); transform: translateY(-2px); box-shadow: 0 4px 16px rgba(201,168,76,.18); }
 
 /* Contact Form */
 .contact-form-wrap {
@@ -855,6 +858,7 @@ body {
   text-transform: uppercase;
   transition: all .2s;
 }
+.footer-socials a svg { width: 16px; height: 16px; }
 .footer-socials a:hover { border-color: var(--blue-light); color: var(--blue-light); background: rgba(201,168,76,.07); }
 
 /* Scroll Top */
